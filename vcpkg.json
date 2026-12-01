@@ -1,0 +1,21 @@
+{
+  "name": "twx-backup-projector",
+  "version-string": "1.0.0",
+  "description": "Project pre-4.0 and 4.0 twx backups into an Android 8.0.80 phone store or an analysis catalog",
+  "builtin-baseline": "0cb190f9915b6464662450af376581c408c5790c",
+  "dependencies": [
+    "openssl",
+    "boost-algorithm",
+    "boost-filesystem",
+    "boost-nowide",
+    "fmt",
+    "spdlog",
+    {
+      "name": "sqlite3",
+      "features": ["fts5"]
+    },
+    "sqlitecpp",
+    "libjpeg-turbo",
+    "pugixml"
+  ]
+}
